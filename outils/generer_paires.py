@@ -3,8 +3,10 @@
 Principe : la catégorie ne doit pas trahir la réponse.
 - « Même photo » : deux recadrages de la même photo, retouchés indépendamment ; au niveau 1, ils ne se
   recouvrent qu'en partie (indice de Jaccard de 0,15 à 0,45) ; aux niveaux 2 et 3, pas du tout.
-- « Photos différentes » : les vues de deux photos que SimCLR trouve les plus semblables, quelle que
-  soit leur catégorie (aucune règle de famille).
+- « Photos différentes » : niveau 1, deux photos de catégories différentes ; niveau 2, même catégorie
+  ou photos que SimCLR juge semblables ; niveau 3, deux photos sosies (même sujet, prise de vue
+  proche : deux berlines blanches, deux fraises du même photographe), donc ni la catégorie ni
+  l'aspect général ne trahissent la réponse.
 Niveau d'une paire (1 facile à 3 très difficile) : d'après la similarité SimCLR (cosinus des projections,
 seuil 0,54 calibré dans Slides/test_simclr/RESULTATS.md). Niveau 3 : SimCLR se trompe.
 
@@ -88,6 +90,16 @@ Z = plonger(enc, proj, images, device)
 S = (Z @ Z.T).numpy()
 qui_np = np.array(qui)
 famille = {p["nom"]: p["famille"] for p in photos}
+# sosies : photos d'un même sujet, de prise de vue proche ; pour un humain, la catégorie ne dit rien
+SOSIES = [{"chien", "golden_0", "golden_1"}, {"labrador_0", "labrador_1"}, {"chat", "siamois_0", "siamois_1"},
+          {"tigre_chat_0", "tigre_chat_1"}, {"renard", "renard2_0", "renard2_1"}, {"ara", "ara2_0", "ara2_1"},
+          {"croissant", "croissant2_0", "croissant2_1"}, {"pain_choc_0", "pain_choc_1"}, {"pizza", "pizza2_0", "pizza2_1"},
+          {"voiture1", "berline_0", "berline_1"}, {"chevaux", "cheval_0"}, {"zebre_0", "zebre_1"}, {"tigre_0", "tigre_1"},
+          {"hibou_0", "hibou_1"}, {"eiffel_0", "eiffel_1"}, {"phare_0", "phare_1"}, {"tournesol_0", "tournesol_1"},
+          {"tulipes_0", "tulipes_1"}, {"fraise_0", "fraise_1"}, {"pomme_0", "pomme_1"}, {"velo_0", "velo_1"},
+          {"macarons_0", "macarons_1"}]
+def sosies(x, y):
+    return x != y and any(x in g and y in g for g in SOSIES)
 print("vues :", len(vues), flush=True)
 
 # --- candidates
@@ -105,6 +117,12 @@ for a in range(len(vues)):
             neg.append((float(S[a, b]), 0.0, a, int(b)))
     for b in rng.sample(list(autres), 3):  # quelques paires quelconques pour le niveau facile
         neg.append((float(S[a, b]), 0.0, a, int(b)))
+for a in range(len(vues)):  # vues les plus proches parmi les photos sosies
+    soeurs = np.array([b for b in range(len(vues)) if sosies(qui[a], qui[b])], dtype=int)
+    if len(soeurs):
+        for b in soeurs[np.argsort(-S[a, soeurs])[:10]]:
+            if a < b:
+                neg.append((float(S[a, b]), 0.0, a, int(b)))
 
 
 def niveau_pos(s, r):
@@ -115,10 +133,10 @@ def niveau_pos(s, r):
     return 0
 
 
-def niveau_neg(s):
-    if s < 0.15: return 1
-    if 0.3 <= s < SEUIL: return 2
-    if s >= SEUIL: return 3
+def niveau_neg(s, a, b):
+    if s < 0.15 and famille[qui[a]] != famille[qui[b]]: return 1
+    if sosies(qui[a], qui[b]) and s >= 0.45: return 3
+    if (famille[qui[a]] == famille[qui[b]] and s >= 0.3) or s >= SEUIL: return 2
     return 0
 
 
@@ -128,7 +146,7 @@ def choisir(cands, niv_fn, meme):
     usage = {1: {}, 2: {}, 3: {}}
     rng.shuffle(cands)
     for s, r, a, b in cands:
-        niv = niv_fn(s, r) if meme else niv_fn(s)
+        niv = niv_fn(s, r) if meme else niv_fn(s, a, b)
         if not niv or len(choix[niv]) >= PAR_CASE:
             continue
         u = usage[niv]
@@ -164,7 +182,7 @@ def meilleur(liste, cle):
 l1_meme = meilleur([(s, a, b) for s, a, b in cp[1]], lambda t: t[0])
 l1_diff = min(cn[1], key=lambda t: t[0])
 l2_meme = min(cp[3], key=lambda t: t[0])
-l2_diff = max([t for t in cn[3] if famille[qui[t[1]]] != famille[qui[t[2]]]], key=lambda t: t[0])
+l2_diff = max(cn[3], key=lambda t: t[0])
 IMG = os.path.join(SLIDES, "images")
 sortie = {"seuil": SEUIL}
 for nom, (s, a, b), meme in (("ligne1_meme", l1_meme, True), ("ligne1_diff", l1_diff, False),
@@ -200,7 +218,10 @@ cand = {
                            for b in np.where([douce(i) for i in range(len(vues))])[0] if a < b)
                    if S[a, b] < 0.15 and famille[qui[a]] != famille[qui[b]]], key=lambda t: t[0]),
     "l2m": sorted([(s, a, b) for s, r, a, b in pos if r == 0 and s < SEUIL], key=lambda t: t[0]),
-    "l2d": sorted([(s, a, b) for s, r, a, b in neg if s >= SEUIL], key=lambda t: (famille[qui[t[1]]] == famille[qui[t[2]]], -t[0])),
+    # sosies, SimCLR trompé d'abord (similarité au-dessus du seuil), puis les plus proches
+    # (sosies épuisés : même catégorie)
+    "l2d": sorted([(s, a, b) for s, r, a, b in neg if famille[qui[a]] == famille[qui[b]] and s >= 0.45],
+                  key=lambda t: (not sosies(qui[t[1]], qui[t[2]]), t[0] < SEUIL, -t[0])),
 }
 versions = [{"l1m": l1_meme, "l1d": l1_diff, "l2m": l2_meme, "l2d": l2_diff}]
 usage, deja = {}, {k: set() for k in cand}
