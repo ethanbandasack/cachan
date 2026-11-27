@@ -5,7 +5,7 @@ Site de l'intervention au lycée de Cachan (30 novembre 2026) : diapositives, je
 ## Mettre à jour
 
 - Diapositives : déposer le PDF à la racine sous le nom `slides.pdf`.
-- Avis : formulaire Framaforms, lien dans `index.html`. Questions en direct : bouton commenté dans `index.html`, à rétablir avec le lien de l'outil choisi.
+- Questions en direct et avis : deux formulaires Framaforms, liens dans `index.html`.
 - Paires du jeu : `uv run --with pillow python -I outils/preparer_photos.py` (photos réduites, hors du dépôt), puis `uv run --with torch --with torchvision --with pillow --with numpy python outils/generer_paires.py <ckpt SimCLR>` (banque `paires/`, `paires.json`, et images des feuillets). Les originaux téléchargés restent hors du dépôt, dans `outils/telechargees/`.
 - Les paires « même photo » sont deux zones de la même photo retouchées séparément ; les paires « photos différentes » sont les photos que SimCLR juge les plus proches, quelle que soit leur catégorie. Niveaux 1 à 3 selon la similarité SimCLR ; au niveau 3, SimCLR se trompe.
 
