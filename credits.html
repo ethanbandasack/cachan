@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crédits des photos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="retour" href="jeu.html">&larr; Jeu</a>
+<h1>Crédits des photos</h1>
+<p class="credits">Photos de Wikimedia Commons et Flickr, affichées recadrées et retouchées par le jeu.</p>
+<ul class="credits" id="liste"></ul>
+<script>
+fetch("photos.json").then((r) => r.json()).then((photos) => {
+  const ul = document.getElementById("liste");
+  for (const p of photos) {
+    const li = document.createElement("li"), a = document.createElement("a");
+    a.href = p.page; a.textContent = p.titre;
+    li.append(a, ` · ${p.auteur} · ${p.licence}`);
+    ul.append(li);
+  }
+});
+</script>
+</body>
+</html>

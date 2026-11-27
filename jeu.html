@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Même photo ?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="retour" href="./">&larr; Accueil</a>
+<h1>Même photo ?</h1>
+<div class="paire">
+  <canvas id="a" width="400" height="300"></canvas>
+  <canvas id="b" width="400" height="300"></canvas>
+</div>
+<div class="choix">
+  <button id="meme" disabled>Même photo</button>
+  <button id="diff" disabled>Photos différentes</button>
+</div>
+<p id="verdict"></p>
+<p id="score">Série : 0 · Meilleure série : 0</p>
+<p><small><a href="credits.html">Crédits des photos</a></small></p>
+<script src="jeu.js"></script>
+</body>
+</html>
