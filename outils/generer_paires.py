@@ -178,3 +178,66 @@ for nom, (s, a, b), meme in (("ligne1_meme", l1_meme, True), ("ligne1_diff", l1_
                    "verdict_simclr": "même photo" if s2 >= SEUIL else "photos différentes"}
     print(nom, qui[a], qui[b], round(s2, 3), sortie[nom]["verdict_simclr"])
 json.dump(sortie, open(os.path.join(SLIDES, "test_simclr", "jeu_v3.json"), "w"), ensure_ascii=False, indent=1)
+
+# --- 20 versions des feuillets (une version = une page A4 = les quatre combinaisons de symboles).
+# Version 1 = paires ci-dessus (celles des diapositives). Chaque version : quatre paires, photos toutes
+# différentes ; une photo sert au plus 3 fois sur l'ensemble ; les paires « différentes » de la ligne 2
+# sont prises de catégories différentes tant que possible.
+N_VERSIONS, PLAFOND = 20, 3
+def douce(i):
+    """Vue sans gris, solarisation ni flou, couleurs proches de l'original : pour la ligne 1, facile."""
+    v = vues[i]
+    if v["gris"] or v["solarisation"] or v["flou"]:
+        return False
+    c = v.get("couleur")
+    return c is None or (0.8 <= c[0] <= 1.2 and 0.8 <= c[1] <= 1.2 and 0.7 <= c[2] <= 1.3 and abs(c[3]) <= 0.04)
+cand = {
+    "l1m": sorted([(s, a, b) for s, r, a, b in pos if s >= 0.85 and r > 0.2 and douce(a) and douce(b)], key=lambda t: -t[0]),
+    # paires faciles : toutes les vues douces de familles différentes, pas seulement les candidates du site
+    "l1d": sorted([(float(S[a, b]), int(a), int(b)) for a, b in
+                   ((a, b) for a in np.where([douce(i) for i in range(len(vues))])[0]
+                           for b in np.where([douce(i) for i in range(len(vues))])[0] if a < b)
+                   if S[a, b] < 0.15 and famille[qui[a]] != famille[qui[b]]], key=lambda t: t[0]),
+    "l2m": sorted([(s, a, b) for s, r, a, b in pos if r == 0 and s < SEUIL], key=lambda t: t[0]),
+    "l2d": sorted([(s, a, b) for s, r, a, b in neg if s >= SEUIL], key=lambda t: (famille[qui[t[1]]] == famille[qui[t[2]]], -t[0])),
+}
+versions = [{"l1m": l1_meme, "l1d": l1_diff, "l2m": l2_meme, "l2d": l2_diff}]
+usage, deja = {}, {k: set() for k in cand}
+def noter(cle, t):
+    for i in (t[1], t[2]):
+        usage[qui[i]] = usage.get(qui[i], 0) + (1 if t[1] != t[2] or i == t[1] else 0)
+    deja[cle].add(frozenset((qui[t[1]], qui[t[2]])))
+for v in versions:
+    for cle, t in v.items():
+        noter(cle, t)
+while len(versions) < N_VERSIONS:
+    v, pris = {}, set()
+    for cle in ("l2d", "l2m", "l1d", "l1m"):
+        for t in cand[cle]:
+            ph = {qui[t[1]], qui[t[2]]}
+            if ph & pris or any(usage.get(p, 0) >= PLAFOND for p in ph) or frozenset(ph) in deja[cle]:
+                continue
+            v[cle] = t; pris |= ph; noter(cle, t)
+            break
+    versions.append(v)
+DOS = os.path.join(SITE, "..", "Feuillet", "images")
+os.makedirs(DOS, exist_ok=True)
+bilan = []
+for n, v in enumerate(versions, 1):
+    ent = {"version": n}
+    for cle, (s, a, b) in v.items():
+        ims = []
+        for cote, i in (("a", a), ("b", b)):
+            im = appliquer(Image.open(origine(qui[i])).convert("RGB"), vues[i]); im.thumbnail((700, 700))
+            im.save(os.path.join(DOS, f"v{n:02d}_{cle}_{cote}.jpg"), quality=85); ims.append(im)
+        za, zb = plonger(enc, proj, ims, device)
+        s2 = float(za @ zb)
+        ent[cle] = {"a": qui[a], "b": qui[b], "similarite": round(s2, 3),
+                    "verdict_simclr": "même photo" if s2 >= SEUIL else "photos différentes"}
+    bilan.append(ent)
+json.dump(bilan, open(os.path.join(SITE, "..", "Feuillet", "versions.json"), "w"), ensure_ascii=False, indent=1)
+juste = {"l1m": "même photo", "l1d": "photos différentes", "l2m": "même photo", "l2d": "photos différentes"}
+for cle in juste:
+    ok = sum(e[cle]["verdict_simclr"] == juste[cle] for e in bilan)
+    print(cle, f"SimCLR juste sur {ok}/{len(bilan)}", "catégories différentes :",
+          sum(famille[e[cle]["a"]] != famille[e[cle]["b"]] for e in bilan))
