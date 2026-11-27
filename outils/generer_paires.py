@@ -1,8 +1,8 @@
 """Banque de paires du jeu « même photo ? » (site et feuillets), jugées par SimCLR.
 
 Principe : la catégorie ne doit pas trahir la réponse.
-- « Même photo » : deux recadrages de la même photo, retouchés indépendamment ; aux niveaux 2 et 3,
-  les deux zones ne se recouvrent pas, donc elles peuvent montrer des choses différentes.
+- « Même photo » : deux recadrages de la même photo, retouchés indépendamment ; au niveau 1, ils ne se
+  recouvrent qu'en partie (indice de Jaccard de 0,15 à 0,45) ; aux niveaux 2 et 3, pas du tout.
 - « Photos différentes » : les vues de deux photos que SimCLR trouve les plus semblables, quelle que
   soit leur catégorie (aucune règle de famille).
 Niveau d'une paire (1 facile à 3 très difficile) : d'après la similarité SimCLR (cosinus des projections,
@@ -108,7 +108,8 @@ for a in range(len(vues)):
 
 
 def niveau_pos(s, r):
-    if s >= 0.85 and r > 0.2: return 1
+    # recouvrement partiel seulement : deux cadrages visiblement différents
+    if s >= 0.8 and 0.15 < r < 0.45: return 1
     if r == 0 and SEUIL <= s < 0.85: return 2
     if r == 0 and s < SEUIL: return 3
     return 0
@@ -192,7 +193,7 @@ def douce(i):
     c = v.get("couleur")
     return c is None or (0.8 <= c[0] <= 1.2 and 0.8 <= c[1] <= 1.2 and 0.7 <= c[2] <= 1.3 and abs(c[3]) <= 0.04)
 cand = {
-    "l1m": sorted([(s, a, b) for s, r, a, b in pos if s >= 0.85 and r > 0.2 and douce(a) and douce(b)], key=lambda t: -t[0]),
+    "l1m": sorted([(s, a, b) for s, r, a, b in pos if s >= 0.8 and 0.15 < r < 0.45 and douce(a) and douce(b)], key=lambda t: -t[0]),
     # paires faciles : toutes les vues douces de familles différentes, pas seulement les candidates du site
     "l1d": sorted([(float(S[a, b]), int(a), int(b)) for a, b in
                    ((a, b) for a in np.where([douce(i) for i in range(len(vues))])[0]
