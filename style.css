@@ -42,7 +42,7 @@ nav a {
 nav a:hover { border-color: var(--accent); }
 .retour { display: inline-block; margin-bottom: 16px; color: var(--doux); text-decoration: none; }
 .paire { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-canvas { width: 100%; aspect-ratio: 4 / 3; border-radius: 8px; background: var(--ligne); display: block; }
+.paire img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; background: var(--ligne); display: block; }
 .choix { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
 button {
   padding: 14px 8px;
