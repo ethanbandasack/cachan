@@ -1,0 +1,1298 @@
+{
+ "beagle_0": {
+  "groupe": "beagle",
+  "famille": "chien",
+  "titre": "Beagle portrait Camry.jpg",
+  "licence": "CC BY 2.0",
+  "auteur": "Ruth Ellison",
+  "page": "https://commons.wikimedia.org/wiki/File:Beagle_portrait_Camry.jpg",
+  "exclu": false
+ },
+ "beagle_1": {
+  "groupe": "beagle",
+  "famille": "chien",
+  "titre": "Beagle portrait contemplative.jpg",
+  "licence": "CC BY-SA 2.0",
+  "auteur": "Eric Ward from Provo, UT, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Beagle_portrait_contemplative.jpg",
+  "exclu": false
+ },
+ "beagle_2": {
+  "groupe": "beagle",
+  "famille": "chien",
+  "titre": "Our friend beagle Richard (2584431954).jpg",
+  "licence": "CC BY-SA 2.0",
+  "auteur": "Nickolas Titkov from Moscow, Russian Federation",
+  "page": "https://commons.wikimedia.org/wiki/File:Our_friend_beagle_Richard_(2584431954).jpg",
+  "exclu": false
+ },
+ "dalmatien_0": {
+  "groupe": "dalmatien",
+  "famille": "chien",
+  "titre": "Dalmatian fetching a stick.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Lucasbosch",
+  "page": "https://commons.wikimedia.org/wiki/File:Dalmatian_fetching_a_stick.jpg",
+  "exclu": false
+ },
+ "dalmatien_1": {
+  "groupe": "dalmatien",
+  "famille": "chien",
+  "titre": "Dog heart (Dalmatian).jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva",
+  "page": "https://commons.wikimedia.org/wiki/File:Dog_heart_(Dalmatian).jpg",
+  "exclu": true
+ },
+ "dalmatien_2": {
+  "groupe": "dalmatien",
+  "famille": "chien",
+  "titre": "BIR Grupp- 6 DALMATINER, Mellanmöllan Honey Pie (24234227655).jpg",
+  "licence": "CC BY 2.0",
+  "auteur": "Svenska Mässan from Sweden",
+  "page": "https://commons.wikimedia.org/wiki/File:BIR_Grupp-_6_DALMATINER,_Mellanm%C3%B6llan_Honey_Pie_(24234227655).jpg",
+  "exclu": false
+ },
+ "border_collie_0": {
+  "groupe": "border_collie",
+  "famille": "chien",
+  "titre": "Border Collie with Heterochromia 2.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "7575u",
+  "page": "https://commons.wikimedia.org/wiki/File:Border_Collie_with_Heterochromia_2.jpg",
+  "exclu": false
+ },
+ "border_collie_1": {
+  "groupe": "border_collie",
+  "famille": "chien",
+  "titre": "Oreo the Border Collie.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "User:GeneralNotability",
+  "page": "https://commons.wikimedia.org/wiki/File:Oreo_the_Border_Collie.jpg",
+  "exclu": false
+ },
+ "border_collie_2": {
+  "groupe": "border_collie",
+  "famille": "chien",
+  "titre": "DOG-BORDER Collie 23OCT99.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Nancy Wong",
+  "page": "https://commons.wikimedia.org/wiki/File:DOG-BORDER_Collie_23OCT99.jpg",
+  "exclu": false
+ },
+ "chat_noir_0": {
+  "groupe": "chat_noir",
+  "famille": "chat",
+  "titre": "Cat November 2010-1a.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Alvesgaspar",
+  "page": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg",
+  "exclu": false
+ },
+ "chat_noir_1": {
+  "groupe": "chat_noir",
+  "famille": "chat",
+  "titre": "Felis catus-cat on snow.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Von.grzanka",
+  "page": "https://commons.wikimedia.org/wiki/File:Felis_catus-cat_on_snow.jpg",
+  "exclu": false
+ },
+ "chat_noir_2": {
+  "groupe": "chat_noir",
+  "famille": "chat",
+  "titre": "Cat playing with a lizard.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Basile Morin",
+  "page": "https://commons.wikimedia.org/wiki/File:Cat_playing_with_a_lizard.jpg",
+  "exclu": false
+ },
+ "chat_roux_0": {
+  "groupe": "chat_roux",
+  "famille": "chat",
+  "titre": "Sex-linked cat colour genetics.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Rachmat Bontara",
+  "page": "https://commons.wikimedia.org/wiki/File:Sex-linked_cat_colour_genetics.jpg",
+  "exclu": true
+ },
+ "chat_roux_1": {
+  "groupe": "chat_roux",
+  "famille": "chat",
+  "titre": "Ginger cat on the street.jpg",
+  "licence": "CC0",
+  "auteur": "Panpanchik",
+  "page": "https://commons.wikimedia.org/wiki/File:Ginger_cat_on_the_street.jpg",
+  "exclu": false
+ },
+ "chat_roux_2": {
+  "groupe": "chat_roux",
+  "famille": "chat",
+  "titre": "Ginger cat on the street07.jpg",
+  "licence": "CC0",
+  "auteur": "Panpanchik",
+  "page": "https://commons.wikimedia.org/wiki/File:Ginger_cat_on_the_street07.jpg",
+  "exclu": false
+ },
+ "flamant_0": {
+  "groupe": "flamant",
+  "famille": "oiseau",
+  "titre": "001 Greater flamingo in flight in the Camargue Photo by Giles Laurent.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Giles Laurent",
+  "page": "https://commons.wikimedia.org/wiki/File:001_Greater_flamingo_in_flight_in_the_Camargue_Photo_by_Giles_Laurent.jpg",
+  "exclu": false
+ },
+ "flamant_1": {
+  "groupe": "flamant",
+  "famille": "oiseau",
+  "titre": "017 Greater flamingo drinking in the Camargue Photo by Giles Laurent.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Giles Laurent",
+  "page": "https://commons.wikimedia.org/wiki/File:017_Greater_flamingo_drinking_in_the_Camargue_Photo_by_Giles_Laurent.jpg",
+  "exclu": false
+ },
+ "flamant_2": {
+  "groupe": "flamant",
+  "famille": "oiseau",
+  "titre": "002 Greater flamingo taking off in the Camargue Photo by Giles Laurent.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Giles Laurent",
+  "page": "https://commons.wikimedia.org/wiki/File:002_Greater_flamingo_taking_off_in_the_Camargue_Photo_by_Giles_Laurent.jpg",
+  "exclu": false
+ },
+ "paon_0": {
+  "groupe": "paon",
+  "famille": "oiseau",
+  "titre": "Paonroue.JPG",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Jebulon",
+  "page": "https://commons.wikimedia.org/wiki/File:Paonroue.JPG",
+  "exclu": false
+ },
+ "paon_1": {
+  "groupe": "paon",
+  "famille": "oiseau",
+  "titre": "White Peacock, Palmitos Park, May 2018.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Martin Falbisoner",
+  "page": "https://commons.wikimedia.org/wiki/File:White_Peacock,_Palmitos_Park,_May_2018.jpg",
+  "exclu": false
+ },
+ "paon_2": {
+  "groupe": "paon",
+  "famille": "oiseau",
+  "titre": "012 Indian peafowl in Keoladeo National Park Photo by Giles Laurent.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Giles Laurent",
+  "page": "https://commons.wikimedia.org/wiki/File:012_Indian_peafowl_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+  "exclu": false
+ },
+ "toucan_0": {
+  "groupe": "toucan",
+  "famille": "oiseau",
+  "titre": "Grey-breasted mountain toucan (Andigena hypoglauca) Caldas.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Charles J. Sharp",
+  "page": "https://commons.wikimedia.org/wiki/File:Grey-breasted_mountain_toucan_(Andigena_hypoglauca)_Caldas.jpg",
+  "exclu": false
+ },
+ "toucan_1": {
+  "groupe": "toucan",
+  "famille": "oiseau",
+  "titre": "Toco Toucan (Ramphastos toco) - 48153967707.jpg",
+  "licence": "CC BY-SA 2.0",
+  "auteur": "Bernard DUPONT",
+  "page": "https://commons.wikimedia.org/wiki/File:Toco_Toucan_(Ramphastos_toco)_-_48153967707.jpg",
+  "exclu": false
+ },
+ "toucan_2": {
+  "groupe": "toucan",
+  "famille": "oiseau",
+  "titre": "006 Toco toucan in Encontro das Águas State Park Photo by Giles Laurent.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Giles Laurent",
+  "page": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+  "exclu": false
+ },
+ "manchot_0": {
+  "groupe": "manchot",
+  "famille": "oiseau",
+  "titre": "Sander-pinguins.jpg",
+  "licence": "Public domain",
+  "auteur": "Sander Spek",
+  "page": "https://commons.wikimedia.org/wiki/File:Sander-pinguins.jpg",
+  "exclu": false
+ },
+ "manchot_1": {
+  "groupe": "manchot",
+  "famille": "oiseau",
+  "titre": "African penguin, Cape Town ( 1050598).jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Matti Blume",
+  "page": "https://commons.wikimedia.org/wiki/File:African_penguin,_Cape_Town_(_1050598).jpg",
+  "exclu": false
+ },
+ "manchot_2": {
+  "groupe": "manchot",
+  "famille": "oiseau",
+  "titre": "Adelie Penguins on iceberg.jpg",
+  "licence": "CC BY 2.0",
+  "auteur": "Jason Auch",
+  "page": "https://commons.wikimedia.org/wiki/File:Adelie_Penguins_on_iceberg.jpg",
+  "exclu": false
+ },
+ "girafe_0": {
+  "groupe": "girafe",
+  "famille": "savane",
+  "titre": "Three giraffes 01.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Byrdyak",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_giraffes_01.jpg",
+  "exclu": false
+ },
+ "girafe_1": {
+  "groupe": "girafe",
+  "famille": "savane",
+  "titre": "Two male giraffes are necking in San Francisco Zoo.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Brocken Inaglory",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_male_giraffes_are_necking_in_San_Francisco_Zoo.jpg",
+  "exclu": false
+ },
+ "girafe_2": {
+  "groupe": "girafe",
+  "famille": "savane",
+  "titre": "006 Giraffe portrait in the Lake Manyara National Park Photo by Giles Laurent.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Giles Laurent",
+  "page": "https://commons.wikimedia.org/wiki/File:006_Giraffe_portrait_in_the_Lake_Manyara_National_Park_Photo_by_Giles_Laurent.jpg",
+  "exclu": false
+ },
+ "elephant_0": {
+  "groupe": "elephant",
+  "famille": "savane",
+  "titre": "African bush elephants (Loxodonta africana) female with six-week-old baby.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Charles J. Sharp",
+  "page": "https://commons.wikimedia.org/wiki/File:African_bush_elephants_(Loxodonta_africana)_female_with_six-week-old_baby.jpg",
+  "exclu": false
+ },
+ "elephant_1": {
+  "groupe": "elephant",
+  "famille": "savane",
+  "titre": "Desert elephant (Loxodonta africana) spraying sand.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Charles J. Sharp",
+  "page": "https://commons.wikimedia.org/wiki/File:Desert_elephant_(Loxodonta_africana)_spraying_sand.jpg",
+  "exclu": false
+ },
+ "elephant_2": {
+  "groupe": "elephant",
+  "famille": "savane",
+  "titre": "Loxodonta africana South Luangwa National Park (1).jpg",
+  "licence": "CC BY 2.0",
+  "auteur": "Geoff Gallice",
+  "page": "https://commons.wikimedia.org/wiki/File:Loxodonta_africana_South_Luangwa_National_Park_(1).jpg",
+  "exclu": false
+ },
+ "lion_0": {
+  "groupe": "lion",
+  "famille": "savane",
+  "titre": "Lions Family Portrait Masai Mara.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Benh LIEU SONG",
+  "page": "https://commons.wikimedia.org/wiki/File:Lions_Family_Portrait_Masai_Mara.jpg",
+  "exclu": false
+ },
+ "lion_1": {
+  "groupe": "lion",
+  "famille": "savane",
+  "titre": "Édouard Manet - Pertuiset, le chasseur de lions.jpg",
+  "licence": "Public domain",
+  "auteur": "Édouard Manet",
+  "page": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Pertuiset,_le_chasseur_de_lions.jpg",
+  "exclu": true
+ },
+ "lion_2": {
+  "groupe": "lion",
+  "famille": "savane",
+  "titre": "Mr. Eugene Petuiset, the Lion Hunter, by Edouard Manet, 1881, oil on canvas - Museu de Arte de São Paulo - DSC07154.jpg",
+  "licence": "Public domain",
+  "auteur": "Daderot",
+  "page": "https://commons.wikimedia.org/wiki/File:Mr._Eugene_Petuiset,_the_Lion_Hunter,_by_Edouard_Manet,_1881,_oil_on_canvas_-_Museu_de_Arte_de_S%C3%A3o_Paulo_-_DSC07154.jpg",
+  "exclu": true
+ },
+ "panda_0": {
+  "groupe": "panda",
+  "famille": "ours",
+  "titre": "Ailuropoda melanoleuca (Panda géant) - 445.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Another one of my pictures:\n\n\n\nThis photograph was taken by Medium69 (William Crochot) and released under the license stated below. You are free to use it for any purpose as long as you credit the author (William Crochot), the Source (Wikimedia Commons) and the license (CC-BY-SA 4.0) in close relation to the image.\n\n\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source RAW. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "page": "https://commons.wikimedia.org/wiki/File:Ailuropoda_melanoleuca_(Panda_g%C3%A9ant)_-_445.jpg",
+  "exclu": false
+ },
+ "panda_1": {
+  "groupe": "panda",
+  "famille": "ours",
+  "titre": "Panda géant (Ailuropoda melanoleuca) (1).jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Gzen92",
+  "page": "https://commons.wikimedia.org/wiki/File:Panda_g%C3%A9ant_(Ailuropoda_melanoleuca)_(1).jpg",
+  "exclu": false
+ },
+ "panda_2": {
+  "groupe": "panda",
+  "famille": "ours",
+  "titre": "Panda géant - tête (Ailuropoda melanoleuca) (2).jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Gzen92",
+  "page": "https://commons.wikimedia.org/wiki/File:Panda_g%C3%A9ant_-_t%C3%AAte_(Ailuropoda_melanoleuca)_(2).jpg",
+  "exclu": false
+ },
+ "koala_0": {
+  "groupe": "koala",
+  "famille": "ours",
+  "titre": "Koala in Zoo Duisburg.jpg",
+  "licence": "CC BY 3.0",
+  "auteur": "Till Niermann",
+  "page": "https://commons.wikimedia.org/wiki/File:Koala_in_Zoo_Duisburg.jpg",
+  "exclu": false
+ },
+ "koala_1": {
+  "groupe": "koala",
+  "famille": "ours",
+  "titre": "Koala climbing tree.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Diliff",
+  "page": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+  "exclu": false
+ },
+ "koala_2": {
+  "groupe": "koala",
+  "famille": "ours",
+  "titre": "Koala and joey.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Benjamint444",
+  "page": "https://commons.wikimedia.org/wiki/File:Koala_and_joey.jpg",
+  "exclu": false
+ },
+ "leopard_0": {
+  "groupe": "leopard",
+  "famille": "felin",
+  "titre": "Panthera pardus close up.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "tropicaLiving",
+  "page": "https://commons.wikimedia.org/wiki/File:Panthera_pardus_close_up.jpg",
+  "exclu": false
+ },
+ "leopard_1": {
+  "groupe": "leopard",
+  "famille": "felin",
+  "titre": "Leopard (Panthera pardus pardus) Kruger.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Charles J. Sharp",
+  "page": "https://commons.wikimedia.org/wiki/File:Leopard_(Panthera_pardus_pardus)_Kruger.jpg",
+  "exclu": false
+ },
+ "leopard_2": {
+  "groupe": "leopard",
+  "famille": "felin",
+  "titre": "Leopardo (Panthera pardus) devorando un antílope, parque nacional Kruger, Sudáfrica, 2018-07-26, DD 07.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Diego Delso",
+  "page": "https://commons.wikimedia.org/wiki/File:Leopardo_(Panthera_pardus)_devorando_un_ant%C3%ADlope,_parque_nacional_Kruger,_Sud%C3%A1frica,_2018-07-26,_DD_07.jpg",
+  "exclu": false
+ },
+ "vache_0": {
+  "groupe": "vache",
+  "famille": "ferme",
+  "titre": "Water reflection of a boy feeding hay to a cow in a paddy field at golden hour in Laos.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Basile Morin",
+  "page": "https://commons.wikimedia.org/wiki/File:Water_reflection_of_a_boy_feeding_hay_to_a_cow_in_a_paddy_field_at_golden_hour_in_Laos.jpg",
+  "exclu": true
+ },
+ "vache_1": {
+  "groupe": "vache",
+  "famille": "ferme",
+  "titre": "Melampyrum arvense RF.jpg",
+  "licence": "CC BY 4.0",
+  "auteur": "Robert Flogaus-Faust",
+  "page": "https://commons.wikimedia.org/wiki/File:Melampyrum_arvense_RF.jpg",
+  "exclu": false
+ },
+ "vache_2": {
+  "groupe": "vache",
+  "famille": "ferme",
+  "titre": "Melampyrum arvense kz15.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Krzysztof Ziarnek, Kenraiz",
+  "page": "https://commons.wikimedia.org/wiki/File:Melampyrum_arvense_kz15.jpg",
+  "exclu": false
+ },
+ "mouton_0": {
+  "groupe": "mouton",
+  "famille": "ferme",
+  "titre": "Flock of sheep.jpg",
+  "licence": "Public domain",
+  "auteur": "Keith Weller",
+  "page": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg",
+  "exclu": false
+ },
+ "mouton_1": {
+  "groupe": "mouton",
+  "famille": "ferme",
+  "titre": "20101020 Sheep shepherd at Vistonida lake Glikoneri Rhodope Prefecture Thrace Greece.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Ggia",
+  "page": "https://commons.wikimedia.org/wiki/File:20101020_Sheep_shepherd_at_Vistonida_lake_Glikoneri_Rhodope_Prefecture_Thrace_Greece.jpg",
+  "exclu": false
+ },
+ "mouton_2": {
+  "groupe": "mouton",
+  "famille": "ferme",
+  "titre": "Swaledale Sheep, Lake District, England - June 2009.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "User:Diliff",
+  "page": "https://commons.wikimedia.org/wiki/File:Swaledale_Sheep,_Lake_District,_England_-_June_2009.jpg",
+  "exclu": false
+ },
+ "lapin_0": {
+  "groupe": "lapin",
+  "famille": "rongeur",
+  "titre": "Lapin blanc.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Fabien1309",
+  "page": "https://commons.wikimedia.org/wiki/File:Lapin_blanc.jpg",
+  "exclu": false
+ },
+ "lapin_1": {
+  "groupe": "lapin",
+  "famille": "rongeur",
+  "titre": "Tile al-Qazwini Louvre MAO1194.jpg",
+  "licence": "Public domain",
+  "auteur": "Unknown artistUnknown artist",
+  "page": "https://commons.wikimedia.org/wiki/File:Tile_al-Qazwini_Louvre_MAO1194.jpg",
+  "exclu": true
+ },
+ "lapin_2": {
+  "groupe": "lapin",
+  "famille": "rongeur",
+  "titre": "Bunny in a small zoo.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Горбунова М.С.",
+  "page": "https://commons.wikimedia.org/wiki/File:Bunny_in_a_small_zoo.jpg",
+  "exclu": false
+ },
+ "ecureuil_0": {
+  "groupe": "ecureuil",
+  "famille": "rongeur",
+  "titre": "Squirrel posing.jpg",
+  "licence": "CC BY 2.0",
+  "auteur": "Peter Trimming",
+  "page": "https://commons.wikimedia.org/wiki/File:Squirrel_posing.jpg",
+  "exclu": false
+ },
+ "ecureuil_1": {
+  "groupe": "ecureuil",
+  "famille": "rongeur",
+  "titre": "Red squirrel (21808).jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Rhododendrites",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_squirrel_(21808).jpg",
+  "exclu": false
+ },
+ "ecureuil_2": {
+  "groupe": "ecureuil",
+  "famille": "rongeur",
+  "titre": "Sciurus vulgaris 186868985.jpg",
+  "licence": "CC BY 4.0",
+  "auteur": "Сергей Неклюдов",
+  "page": "https://commons.wikimedia.org/wiki/File:Sciurus_vulgaris_186868985.jpg",
+  "exclu": false
+ },
+ "papillon_0": {
+  "groupe": "papillon",
+  "famille": "insecte",
+  "titre": "Peacock butterfly (Aglais io) 2.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Charles J. Sharp",
+  "page": "https://commons.wikimedia.org/wiki/File:Peacock_butterfly_(Aglais_io)_2.jpg",
+  "exclu": false
+ },
+ "papillon_1": {
+  "groupe": "papillon",
+  "famille": "insecte",
+  "titre": "Asclepias syriaca close up of the seed copy.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Brocken Inaglory",
+  "page": "https://commons.wikimedia.org/wiki/File:Asclepias_syriaca_close_up_of_the_seed_copy.jpg",
+  "exclu": false
+ },
+ "papillon_2": {
+  "groupe": "papillon",
+  "famille": "insecte",
+  "titre": "Zinnia angustifolia Flower and butterfly..jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Ezhuttukari",
+  "page": "https://commons.wikimedia.org/wiki/File:Zinnia_angustifolia_Flower_and_butterfly..jpg",
+  "exclu": false
+ },
+ "coccinelle_0": {
+  "groupe": "coccinelle",
+  "famille": "insecte",
+  "titre": "Siebenpunkt-Marienkäfer (Coccinella septempunctata) auf Blüte im FFH-Gebiet \"Viernheimer Waldheide und angrenzende Flächen\".jpg",
+  "licence": "CC BY 4.0",
+  "auteur": "Stephan Sprinz",
+  "page": "https://commons.wikimedia.org/wiki/File:Siebenpunkt-Marienk%C3%A4fer_(Coccinella_septempunctata)_auf_Bl%C3%BCte_im_FFH-Gebiet_%22Viernheimer_Waldheide_und_angrenzende_Fl%C3%A4chen%22.jpg",
+  "exclu": false
+ },
+ "coccinelle_1": {
+  "groupe": "coccinelle",
+  "famille": "insecte",
+  "titre": "Blue flowers and ladybird beetle 2015.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Megalibrarygirl",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_flowers_and_ladybird_beetle_2015.jpg",
+  "exclu": false
+ },
+ "coccinelle_2": {
+  "groupe": "coccinelle",
+  "famille": "insecte",
+  "titre": "Ladybug eating aphids. (49485764276).jpg",
+  "licence": "CC0",
+  "auteur": "DAVID S. FERRY III from PLANT CITY,FL., U.S.A.",
+  "page": "https://commons.wikimedia.org/wiki/File:Ladybug_eating_aphids._(49485764276).jpg",
+  "exclu": false
+ },
+ "meduse_0": {
+  "groupe": "meduse",
+  "famille": "mer",
+  "titre": "Lion's mane jellyfish in Gullmarn fjord at Sämstad 8.jpg",
+  "licence": "CC0",
+  "auteur": "W.carter",
+  "page": "https://commons.wikimedia.org/wiki/File:Lion%27s_mane_jellyfish_in_Gullmarn_fjord_at_S%C3%A4mstad_8.jpg",
+  "exclu": false
+ },
+ "meduse_1": {
+  "groupe": "meduse",
+  "famille": "mer",
+  "titre": "Jellyfish from Corpus Christi.jpg",
+  "licence": "CC0",
+  "auteur": "Miguel Angel Omaña Rojas",
+  "page": "https://commons.wikimedia.org/wiki/File:Jellyfish_from_Corpus_Christi.jpg",
+  "exclu": false
+ },
+ "meduse_2": {
+  "groupe": "meduse",
+  "famille": "mer",
+  "titre": "Moon jellyfish at Gota Sagher.JPG",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Alexander Vasenin",
+  "page": "https://commons.wikimedia.org/wiki/File:Moon_jellyfish_at_Gota_Sagher.JPG",
+  "exclu": false
+ },
+ "poisson_rouge_0": {
+  "groupe": "poisson_rouge",
+  "famille": "mer",
+  "titre": "Fountain with goldfish in Jardí del Bisbe 03.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Kritzolina",
+  "page": "https://commons.wikimedia.org/wiki/File:Fountain_with_goldfish_in_Jard%C3%AD_del_Bisbe_03.jpg",
+  "exclu": false
+ },
+ "poisson_rouge_1": {
+  "groupe": "poisson_rouge",
+  "famille": "mer",
+  "titre": "Fountain with goldfish in Jardí del Bisbe 02.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Kritzolina",
+  "page": "https://commons.wikimedia.org/wiki/File:Fountain_with_goldfish_in_Jard%C3%AD_del_Bisbe_02.jpg",
+  "exclu": false
+ },
+ "poisson_rouge_2": {
+  "groupe": "poisson_rouge",
+  "famille": "mer",
+  "titre": "Carassius auratus black telescope.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "IssamBarhoumi",
+  "page": "https://commons.wikimedia.org/wiki/File:Carassius_auratus_black_telescope.jpg",
+  "exclu": false
+ },
+ "baguette_0": {
+  "groupe": "baguette",
+  "famille": "pain",
+  "titre": "Традиционално сервиран ајвар.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Mila Atkovska",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%80%D0%B0%D0%BD_%D0%B0%D1%98%D0%B2%D0%B0%D1%80.jpg",
+  "exclu": false
+ },
+ "baguette_1": {
+  "groupe": "baguette",
+  "famille": "pain",
+  "titre": "Brot 001 2016 07 03.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Friedrich Haag",
+  "page": "https://commons.wikimedia.org/wiki/File:Brot_001_2016_07_03.jpg",
+  "exclu": false
+ },
+ "baguette_2": {
+  "groupe": "baguette",
+  "famille": "pain",
+  "titre": "Baguette mie.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Popo le Chien",
+  "page": "https://commons.wikimedia.org/wiki/File:Baguette_mie.jpg",
+  "exclu": false
+ },
+ "sushi_0": {
+  "groupe": "sushi",
+  "famille": "plat",
+  "titre": "Sashimi of São Paulo.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Wilfredor",
+  "page": "https://commons.wikimedia.org/wiki/File:Sashimi_of_S%C3%A3o_Paulo.jpg",
+  "exclu": false
+ },
+ "sushi_1": {
+  "groupe": "sushi",
+  "famille": "plat",
+  "titre": "Various sushi, beautiful October night at midnight.jpg",
+  "licence": "CC BY-SA 2.0",
+  "auteur": "Yumi Kimura",
+  "page": "https://commons.wikimedia.org/wiki/File:Various_sushi,_beautiful_October_night_at_midnight.jpg",
+  "exclu": false
+ },
+ "sushi_2": {
+  "groupe": "sushi",
+  "famille": "plat",
+  "titre": "Sushi mini set 01.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Pannet",
+  "page": "https://commons.wikimedia.org/wiki/File:Sushi_mini_set_01.jpg",
+  "exclu": false
+ },
+ "burger_0": {
+  "groupe": "burger",
+  "famille": "plat",
+  "titre": "Big Mac hamburger.jpg",
+  "licence": "CC0",
+  "auteur": "Evan-Amos",
+  "page": "https://commons.wikimedia.org/wiki/File:Big_Mac_hamburger.jpg",
+  "exclu": false
+ },
+ "burger_1": {
+  "groupe": "burger",
+  "famille": "plat",
+  "titre": "NCI Visuals Food Hamburger.jpg",
+  "licence": "Public domain",
+  "auteur": "Len Rizzi (photographer)",
+  "page": "https://commons.wikimedia.org/wiki/File:NCI_Visuals_Food_Hamburger.jpg",
+  "exclu": false
+ },
+ "burger_2": {
+  "groupe": "burger",
+  "famille": "plat",
+  "titre": "Burger King double cheeseburger.jpg",
+  "licence": "Public domain",
+  "auteur": "Luke",
+  "page": "https://commons.wikimedia.org/wiki/File:Burger_King_double_cheeseburger.jpg",
+  "exclu": false
+ },
+ "donut_0": {
+  "groupe": "donut",
+  "famille": "gateau",
+  "titre": "Doughnut (economic model).jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "DoughnutEconomics",
+  "page": "https://commons.wikimedia.org/wiki/File:Doughnut_(economic_model).jpg",
+  "exclu": true
+ },
+ "donut_1": {
+  "groupe": "donut",
+  "famille": "gateau",
+  "titre": "Doughnut 2.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Gaurav Dhwaj Khadka",
+  "page": "https://commons.wikimedia.org/wiki/File:Doughnut_2.jpg",
+  "exclu": false
+ },
+ "donut_2": {
+  "groupe": "donut",
+  "famille": "gateau",
+  "titre": "Doughnut 1.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Gaurav Dhwaj Khadka",
+  "page": "https://commons.wikimedia.org/wiki/File:Doughnut_1.jpg",
+  "exclu": false
+ },
+ "cupcake_0": {
+  "groupe": "cupcake",
+  "famille": "gateau",
+  "titre": "Cheshire cupcakes.jpg",
+  "licence": "CC BY 3.0",
+  "auteur": "Katjaskupcakes katja Seaton",
+  "page": "https://commons.wikimedia.org/wiki/File:Cheshire_cupcakes.jpg",
+  "exclu": false
+ },
+ "cupcake_1": {
+  "groupe": "cupcake",
+  "famille": "gateau",
+  "titre": "Starbucks badminton sea blue cupcake (1).jpg",
+  "licence": "CC0",
+  "auteur": "Fumikas Sagisavas",
+  "page": "https://commons.wikimedia.org/wiki/File:Starbucks_badminton_sea_blue_cupcake_(1).jpg",
+  "exclu": false
+ },
+ "cupcake_2": {
+  "groupe": "cupcake",
+  "famille": "gateau",
+  "titre": "Starbucks badminton sea blue cupcake (2).jpg",
+  "licence": "CC0",
+  "auteur": "Fumikas Sagisavas",
+  "page": "https://commons.wikimedia.org/wiki/File:Starbucks_badminton_sea_blue_cupcake_(2).jpg",
+  "exclu": false
+ },
+ "orange_0": {
+  "groupe": "orange",
+  "famille": "fruit",
+  "titre": "Oranges - whole-halved-segment.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Ivar Leidus",
+  "page": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+  "exclu": false
+ },
+ "orange_1": {
+  "groupe": "orange",
+  "famille": "fruit",
+  "titre": "Ambersweet oranges.jpg",
+  "licence": "Public domain",
+  "auteur": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ambersweet_oranges.jpg",
+  "exclu": false
+ },
+ "orange_2": {
+  "groupe": "orange",
+  "famille": "fruit",
+  "titre": "Orange-Fruit-Pieces.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Evan-Amos",
+  "page": "https://commons.wikimedia.org/wiki/File:Orange-Fruit-Pieces.jpg",
+  "exclu": false
+ },
+ "banane_0": {
+  "groupe": "banane",
+  "famille": "fruit",
+  "titre": "Cavendish banana from Maracaibo.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Wilfredor",
+  "page": "https://commons.wikimedia.org/wiki/File:Cavendish_banana_from_Maracaibo.jpg",
+  "exclu": false
+ },
+ "banane_1": {
+  "groupe": "banane",
+  "famille": "fruit",
+  "titre": "Bananas on black background 02.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Krzysztof Golik",
+  "page": "https://commons.wikimedia.org/wiki/File:Bananas_on_black_background_02.jpg",
+  "exclu": false
+ },
+ "banane_2": {
+  "groupe": "banane",
+  "famille": "fruit",
+  "titre": "Green raw bananas.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Vitaium",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_raw_bananas.jpg",
+  "exclu": false
+ },
+ "citron_0": {
+  "groupe": "citron",
+  "famille": "fruit",
+  "titre": "Lemon - whole and split.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Ivar Leidus",
+  "page": "https://commons.wikimedia.org/wiki/File:Lemon_-_whole_and_split.jpg",
+  "exclu": false
+ },
+ "citron_1": {
+  "groupe": "citron",
+  "famille": "fruit",
+  "titre": "Lemon tree full of Lemons, Burj Bhalaike.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Kuldeepburjbhalaike",
+  "page": "https://commons.wikimedia.org/wiki/File:Lemon_tree_full_of_Lemons,_Burj_Bhalaike.jpg",
+  "exclu": false
+ },
+ "citron_2": {
+  "groupe": "citron",
+  "famille": "fruit",
+  "titre": "Five Lemons on lemon tree, Burj Bhalaike.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Kuldeepburjbhalaike",
+  "page": "https://commons.wikimedia.org/wiki/File:Five_Lemons_on_lemon_tree,_Burj_Bhalaike.jpg",
+  "exclu": false
+ },
+ "cerise_0": {
+  "groupe": "cerise",
+  "famille": "fruit",
+  "titre": "Cherry Stella444.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Benjamint444, edited by Fir0002",
+  "page": "https://commons.wikimedia.org/wiki/File:Cherry_Stella444.jpg",
+  "exclu": false
+ },
+ "cerise_1": {
+  "groupe": "cerise",
+  "famille": "fruit",
+  "titre": "Kirschholzbrett -- 2021 -- 7656.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Dietmar Rabich",
+  "page": "https://commons.wikimedia.org/wiki/File:Kirschholzbrett_--_2021_--_7656.jpg",
+  "exclu": true
+ },
+ "cerise_2": {
+  "groupe": "cerise",
+  "famille": "fruit",
+  "titre": "Dülmen, Hausdülmen, Baumwurzel -- 2021 -- 7057.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Dietmar Rabich",
+  "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Hausd%C3%BClmen,_Baumwurzel_--_2021_--_7057.jpg",
+  "exclu": true
+ },
+ "pasteque_0": {
+  "groupe": "pasteque",
+  "famille": "fruit",
+  "titre": "Watermelon slice, May 2024.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Ralff Nestor Nacor",
+  "page": "https://commons.wikimedia.org/wiki/File:Watermelon_slice,_May_2024.jpg",
+  "exclu": false
+ },
+ "pasteque_1": {
+  "groupe": "pasteque",
+  "famille": "fruit",
+  "titre": "Slice of Watermelon from Wilson Farm, Lexington MA.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "John Phelan",
+  "page": "https://commons.wikimedia.org/wiki/File:Slice_of_Watermelon_from_Wilson_Farm,_Lexington_MA.jpg",
+  "exclu": false
+ },
+ "pasteque_2": {
+  "groupe": "pasteque",
+  "famille": "fruit",
+  "titre": "Watermelon slice.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Mishra12krati",
+  "page": "https://commons.wikimedia.org/wiki/File:Watermelon_slice.jpg",
+  "exclu": false
+ },
+ "brocoli_0": {
+  "groupe": "brocoli",
+  "famille": "legume",
+  "titre": "Romanesco broccoli 2025 G2.jpg",
+  "licence": "CC BY 4.0",
+  "auteur": "George Chernilevsky",
+  "page": "https://commons.wikimedia.org/wiki/File:Romanesco_broccoli_2025_G2.jpg",
+  "exclu": false
+ },
+ "brocoli_1": {
+  "groupe": "brocoli",
+  "famille": "legume",
+  "titre": "Romanesco broccoli (Brassica oleracea).jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Ivar Leidus",
+  "page": "https://commons.wikimedia.org/wiki/File:Romanesco_broccoli_(Brassica_oleracea).jpg",
+  "exclu": false
+ },
+ "brocoli_2": {
+  "groupe": "brocoli",
+  "famille": "legume",
+  "titre": "Romanesco broccoli texture.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Ivar Leidus",
+  "page": "https://commons.wikimedia.org/wiki/File:Romanesco_broccoli_texture.jpg",
+  "exclu": false
+ },
+ "tomate_0": {
+  "groupe": "tomate",
+  "famille": "legume",
+  "titre": "Tomato plant 2026 G2.jpg",
+  "licence": "CC BY 4.0",
+  "auteur": "George Chernilevsky",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomato_plant_2026_G2.jpg",
+  "exclu": false
+ },
+ "tomate_1": {
+  "groupe": "tomate",
+  "famille": "legume",
+  "titre": "Organic home-grown tomatoes - unripe to ripe.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Michal Klajban",
+  "page": "https://commons.wikimedia.org/wiki/File:Organic_home-grown_tomatoes_-_unripe_to_ripe.jpg",
+  "exclu": false
+ },
+ "tomate_2": {
+  "groupe": "tomate",
+  "famille": "legume",
+  "titre": "Tomato je.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Softeis",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+  "exclu": false
+ },
+ "guitare_0": {
+  "groupe": "guitare",
+  "famille": "instrument",
+  "titre": "Man playing an acoustic brazilian guitar (Violão) on Marco Zero Square, Refice, Pernambuco, Brazil.jpg",
+  "licence": "CC0",
+  "auteur": "Wilfredor",
+  "page": "https://commons.wikimedia.org/wiki/File:Man_playing_an_acoustic_brazilian_guitar_(Viol%C3%A3o)_on_Marco_Zero_Square,_Refice,_Pernambuco,_Brazil.jpg",
+  "exclu": false
+ },
+ "guitare_1": {
+  "groupe": "guitare",
+  "famille": "instrument",
+  "titre": "Harri Stojka 30.08.2008c.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Manfred Werner - Tsui",
+  "page": "https://commons.wikimedia.org/wiki/File:Harri_Stojka_30.08.2008c.jpg",
+  "exclu": true
+ },
+ "guitare_2": {
+  "groupe": "guitare",
+  "famille": "instrument",
+  "titre": "00 Walden Acoustic Guitar D310e 01.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Elmschrat",
+  "page": "https://commons.wikimedia.org/wiki/File:00_Walden_Acoustic_Guitar_D310e_01.jpg",
+  "exclu": false
+ },
+ "violon_0": {
+  "groupe": "violon",
+  "famille": "instrument",
+  "titre": "Bow Fiddle Rock East.jpg",
+  "licence": "CC BY-SA 2.0",
+  "auteur": "Lucas Kendall",
+  "page": "https://commons.wikimedia.org/wiki/File:Bow_Fiddle_Rock_East.jpg",
+  "exclu": false
+ },
+ "violon_1": {
+  "groupe": "violon",
+  "famille": "instrument",
+  "titre": "Violin by Daniel Jason Karjadi.jpg",
+  "licence": "CC BY-SA 2.0",
+  "auteur": "Daniel Jason Karjadi ; cropped by Eugenio Hansen, OFS",
+  "page": "https://commons.wikimedia.org/wiki/File:Violin_by_Daniel_Jason_Karjadi.jpg",
+  "exclu": false
+ },
+ "violon_2": {
+  "groupe": "violon",
+  "famille": "instrument",
+  "titre": "Čelo and Violin with bow on the small table (2019-06-30 13.00.34 by Marko Milivojevic @PIXNIO 2590929).jpg",
+  "licence": "CC0",
+  "auteur": "Marko Milivojevic (milim84)",
+  "page": "https://commons.wikimedia.org/wiki/File:%C4%8Celo_and_Violin_with_bow_on_the_small_table_(2019-06-30_13.00.34_by_Marko_Milivojevic_@PIXNIO_2590929).jpg",
+  "exclu": false
+ },
+ "theiere_0": {
+  "groupe": "theiere",
+  "famille": "objet",
+  "titre": "Teapot 2010 G1.jpg",
+  "licence": "Public domain",
+  "auteur": "George Chernilevsky",
+  "page": "https://commons.wikimedia.org/wiki/File:Teapot_2010_G1.jpg",
+  "exclu": false
+ },
+ "theiere_1": {
+  "groupe": "theiere",
+  "famille": "objet",
+  "titre": "The assassin's teapot and the greedy cup.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "acacuss",
+  "page": "https://commons.wikimedia.org/wiki/File:The_assassin%27s_teapot_and_the_greedy_cup.jpg",
+  "exclu": false
+ },
+ "theiere_2": {
+  "groupe": "theiere",
+  "famille": "objet",
+  "titre": "2025.12.27 Minsk Flea Market Minsk Porcelain Factory Teapot Sugar Bowl.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Tess Mattew",
+  "page": "https://commons.wikimedia.org/wiki/File:2025.12.27_Minsk_Flea_Market_Minsk_Porcelain_Factory_Teapot_Sugar_Bowl.jpg",
+  "exclu": false
+ },
+ "tasse_0": {
+  "groupe": "tasse",
+  "famille": "objet",
+  "titre": "A small cup of coffee.JPG",
+  "licence": "CC BY-SA 2.0",
+  "auteur": "Julius Schorzman",
+  "page": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG",
+  "exclu": false
+ },
+ "tasse_1": {
+  "groupe": "tasse",
+  "famille": "objet",
+  "titre": "Cream and red coffee cup-shaped balconies, Niimi Tableware, Kappabashi Dougu Street, Tokyo, Japan.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Basile Morin",
+  "page": "https://commons.wikimedia.org/wiki/File:Cream_and_red_coffee_cup-shaped_balconies,_Niimi_Tableware,_Kappabashi_Dougu_Street,_Tokyo,_Japan.jpg",
+  "exclu": false
+ },
+ "tasse_2": {
+  "groupe": "tasse",
+  "famille": "objet",
+  "titre": "Cup of coffee (Serbian cuisine, Grand kava).jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Petar Milošević",
+  "page": "https://commons.wikimedia.org/wiki/File:Cup_of_coffee_(Serbian_cuisine,_Grand_kava).jpg",
+  "exclu": false
+ },
+ "parapluie_0": {
+  "groupe": "parapluie",
+  "famille": "objet",
+  "titre": "The Umbrella Workshop.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Sopyaylynn",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Umbrella_Workshop.jpg",
+  "exclu": false
+ },
+ "parapluie_1": {
+  "groupe": "parapluie",
+  "famille": "objet",
+  "titre": "Beige and brown oil-paper umbrella on the edge of a wooden house in Luang Prabang Laos.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Basile Morin",
+  "page": "https://commons.wikimedia.org/wiki/File:Beige_and_brown_oil-paper_umbrella_on_the_edge_of_a_wooden_house_in_Luang_Prabang_Laos.jpg",
+  "exclu": false
+ },
+ "parapluie_2": {
+  "groupe": "parapluie",
+  "famille": "objet",
+  "titre": "Folding umbrella 01.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Kritzolina",
+  "page": "https://commons.wikimedia.org/wiki/File:Folding_umbrella_01.jpg",
+  "exclu": false
+ },
+ "bus_rouge_0": {
+  "groupe": "bus_rouge",
+  "famille": "vehicule",
+  "titre": "Red double decker bus, Epping, Essex - April 2021.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Mutney",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_double_decker_bus,_Epping,_Essex_-_April_2021.jpg",
+  "exclu": false
+ },
+ "bus_rouge_1": {
+  "groupe": "bus_rouge",
+  "famille": "vehicule",
+  "titre": "A former Midland Red double-decker bus - geograph.org.uk - 8381447.jpg",
+  "licence": "CC BY-SA 2.0",
+  "auteur": "Richard Law",
+  "page": "https://commons.wikimedia.org/wiki/File:A_former_Midland_Red_double-decker_bus_-_geograph.org.uk_-_8381447.jpg",
+  "exclu": false
+ },
+ "bus_rouge_2": {
+  "groupe": "bus_rouge",
+  "famille": "vehicule",
+  "titre": "Old red double-decker bus detail, Cwmbran - geograph.org.uk - 8032296.jpg",
+  "licence": "CC BY-SA 2.0",
+  "auteur": "Jaggery",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_red_double-decker_bus_detail,_Cwmbran_-_geograph.org.uk_-_8032296.jpg",
+  "exclu": false
+ },
+ "moulin_0": {
+  "groupe": "moulin",
+  "famille": "monument",
+  "titre": "Amrumer Windmühle (2018).jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Frank Schulenburg",
+  "page": "https://commons.wikimedia.org/wiki/File:Amrumer_Windm%C3%BChle_(2018).jpg",
+  "exclu": false
+ },
+ "moulin_1": {
+  "groupe": "moulin",
+  "famille": "monument",
+  "titre": "Windmill of the Redounel in La Couvertoirade (10).jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Krzysztof Golik",
+  "page": "https://commons.wikimedia.org/wiki/File:Windmill_of_the_Redounel_in_La_Couvertoirade_(10).jpg",
+  "exclu": false
+ },
+ "moulin_2": {
+  "groupe": "moulin",
+  "famille": "monument",
+  "titre": "Former windmill, Salasc 01.jpg",
+  "licence": "CC BY 4.0",
+  "auteur": "Christian Ferrer",
+  "page": "https://commons.wikimedia.org/wiki/File:Former_windmill,_Salasc_01.jpg",
+  "exclu": false
+ },
+ "voilier_0": {
+  "groupe": "voilier",
+  "famille": "bateau",
+  "titre": "Zoutelande (NL), Strand, Blick auf die Nordsee -- 2022 -- 4984.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Dietmar Rabich",
+  "page": "https://commons.wikimedia.org/wiki/File:Zoutelande_(NL),_Strand,_Blick_auf_die_Nordsee_--_2022_--_4984.jpg",
+  "exclu": false
+ },
+ "voilier_1": {
+  "groupe": "voilier",
+  "famille": "bateau",
+  "titre": "Zöbigker Hafen, Cospudener See, Markkleeberg, 1709102012, ako.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Ansgar Koreng",
+  "page": "https://commons.wikimedia.org/wiki/File:Z%C3%B6bigker_Hafen,_Cospudener_See,_Markkleeberg,_1709102012,_ako.jpg",
+  "exclu": false
+ },
+ "voilier_2": {
+  "groupe": "voilier",
+  "famille": "bateau",
+  "titre": "Vents du Sud - Le Grau-du-Roi 03.jpg",
+  "licence": "CC BY 4.0",
+  "auteur": "Christian Ferrer",
+  "page": "https://commons.wikimedia.org/wiki/File:Vents_du_Sud_-_Le_Grau-du-Roi_03.jpg",
+  "exclu": false
+ },
+ "montagne_0": {
+  "groupe": "montagne",
+  "famille": "paysage",
+  "titre": "Vihren & Kutelo Pirin Mountains Bulgaria 2025.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "kallerna",
+  "page": "https://commons.wikimedia.org/wiki/File:Vihren_%26_Kutelo_Pirin_Mountains_Bulgaria_2025.jpg",
+  "exclu": false
+ },
+ "montagne_1": {
+  "groupe": "montagne",
+  "famille": "paysage",
+  "titre": "Barn on Mastlé mountain Gherdëina.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "page": "https://commons.wikimedia.org/wiki/File:Barn_on_Mastl%C3%A9_mountain_Gherd%C3%ABina.jpg",
+  "exclu": false
+ },
+ "montagne_2": {
+  "groupe": "montagne",
+  "famille": "paysage",
+  "titre": "Snowy Rocky Mountain peak (6452977243).jpg",
+  "licence": "CC BY 2.0",
+  "auteur": "Maarten Heerlien from Voorschoten, The Netherlands",
+  "page": "https://commons.wikimedia.org/wiki/File:Snowy_Rocky_Mountain_peak_(6452977243).jpg",
+  "exclu": false
+ },
+ "rose_0": {
+  "groupe": "rose",
+  "famille": "fleur",
+  "titre": "Red rose with black background.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Laitche",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_rose_with_black_background.jpg",
+  "exclu": false
+ },
+ "rose_1": {
+  "groupe": "rose",
+  "famille": "fleur",
+  "titre": "Red Rose Flower IITMandi Himachal Aug19 D72 11473.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Rose_Flower_IITMandi_Himachal_Aug19_D72_11473.jpg",
+  "exclu": false
+ },
+ "rose_2": {
+  "groupe": "rose",
+  "famille": "fleur",
+  "titre": "Red-Rose-Sitia-Crete.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Petro Stelte",
+  "page": "https://commons.wikimedia.org/wiki/File:Red-Rose-Sitia-Crete.jpg",
+  "exclu": false
+ },
+ "marguerite_0": {
+  "groupe": "marguerite",
+  "famille": "fleur",
+  "titre": "Leucanthemum vulgare 'Filigran' Flower 2200px.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Photo by and (c)2008 Derek Ramsey (Ram-Man).  Co-attribution must be given to the Chanticleer Garden.",
+  "page": "https://commons.wikimedia.org/wiki/File:Leucanthemum_vulgare_%27Filigran%27_Flower_2200px.jpg",
+  "exclu": false
+ },
+ "marguerite_1": {
+  "groupe": "marguerite",
+  "famille": "fleur",
+  "titre": "African Cape Daisy (Osteospermum barberiae).jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "AntanO",
+  "page": "https://commons.wikimedia.org/wiki/File:African_Cape_Daisy_(Osteospermum_barberiae).jpg",
+  "exclu": false
+ },
+ "marguerite_2": {
+  "groupe": "marguerite",
+  "famille": "fleur",
+  "titre": "Pink twinged daisy on table edit.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Photo by and (c) 2007 Jina Lee.  Edited by User:Ram-Man.",
+  "page": "https://commons.wikimedia.org/wiki/File:Pink_twinged_daisy_on_table_edit.jpg",
+  "exclu": false
+ },
+ "lavande_0": {
+  "groupe": "lavande",
+  "famille": "fleur",
+  "titre": "Lavender field on Hvar.JPG",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "F.G. comm",
+  "page": "https://commons.wikimedia.org/wiki/File:Lavender_field_on_Hvar.JPG",
+  "exclu": false
+ },
+ "lavande_1": {
+  "groupe": "lavande",
+  "famille": "fleur",
+  "titre": "Lavender field in Misato Town, Akita 20180624e.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "掬茶",
+  "page": "https://commons.wikimedia.org/wiki/File:Lavender_field_in_Misato_Town,_Akita_20180624e.jpg",
+  "exclu": false
+ },
+ "lavande_2": {
+  "groupe": "lavande",
+  "famille": "fleur",
+  "titre": "Lavender field in bloom.jpg",
+  "licence": "CC0",
+  "auteur": "Robert Brink",
+  "page": "https://commons.wikimedia.org/wiki/File:Lavender_field_in_bloom.jpg",
+  "exclu": false
+ },
+ "cactus_0": {
+  "groupe": "cactus",
+  "famille": "plante",
+  "titre": "Top Chin Cactus Ooty Jun25 A7CR 05768-856 zsp.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Timothy A. Gonsalves",
+  "page": "https://commons.wikimedia.org/wiki/File:Top_Chin_Cactus_Ooty_Jun25_A7CR_05768-856_zsp.jpg",
+  "exclu": false
+ },
+ "cactus_1": {
+  "groupe": "cactus",
+  "famille": "plante",
+  "titre": "Pachycereus pringlei forest.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Tomascastelazo",
+  "page": "https://commons.wikimedia.org/wiki/File:Pachycereus_pringlei_forest.jpg",
+  "exclu": false
+ },
+ "cactus_2": {
+  "groupe": "cactus",
+  "famille": "plante",
+  "titre": "20200813 EchinopsisOxygona DSC03702 PtrQs.jpg",
+  "licence": "CC BY-SA 4.0",
+  "auteur": "PtrQs",
+  "page": "https://commons.wikimedia.org/wiki/File:20200813_EchinopsisOxygona_DSC03702_PtrQs.jpg",
+  "exclu": false
+ }
+}

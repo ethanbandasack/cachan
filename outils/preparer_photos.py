@@ -59,5 +59,13 @@ for nom, famille in COMMONS.items():
     enregistrer(os.path.join(ICI, "telechargees", f"{nom}.jpg"), nom)
     sortie.append({"nom": nom, "famille": famille, "titre": c["titre"].removeprefix("File:"),
                    "auteur": sans_balises(c["auteur"]), "licence": c["licence"], "page": c["page"]})
+# second lot (telecharger_lot2.py) : trois photos par sujet, sauf celles écartées à la relecture
+lot2 = os.path.join(ICI, "lot2.json")
+for nom, c in (json.load(open(lot2)).items() if os.path.exists(lot2) else []):
+    if c["exclu"]:
+        continue
+    enregistrer(os.path.join(ICI, "telechargees", f"{nom}.jpg"), nom)
+    sortie.append({"nom": nom, "famille": c["famille"], "groupe": c["groupe"], "titre": c["titre"],
+                   "auteur": c["auteur"], "licence": c["licence"], "page": c["page"]})
 json.dump(sortie, open(os.path.join(SITE, "photos.json"), "w"), ensure_ascii=False, indent=1)
 print(len(sortie), "photos")
